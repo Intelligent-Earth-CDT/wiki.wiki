@@ -16,3 +16,12 @@ This is needed because JASMIN works with SLURM, which is a job scheduler that ma
 - See the [JASMIN User Guide](https://help.jasmin.ac.uk/docs/batch-computing/how-to-submit-a-job/) for more information on how to submit jobs.
 
 
+# My Vs Code Session does not work
+
+First, open VS Code’s settings using either the command palette ( Ctrl/Command+Shift+P then search for Open Settings (UI)) or by clicking on the cog wheel icon (usually at the bottom left of the window) and choosing “Settings”.
+Search for remote.ssh use server or navigate using the sidebar on the left to find the following two settings:
+Extensions > Remote - SSH > Use Exec Server
+Extensions > Remote - SSH > Use Local Server
+Untick the first one and try connecting again. If this doesn’t work, try unticking the second one too, which will hopefully fix the issue.
+
+
